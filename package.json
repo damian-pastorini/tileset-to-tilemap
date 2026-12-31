@@ -1,6 +1,6 @@
 {
     "name": "@reldens/tileset-to-tilemap",
-    "version": "0.37.0",
+    "version": "0.38.0",
     "description": "Reldens - Tileset to Tile Map",
     "author": "Damian A. Pastorini",
     "license": "MIT",
@@ -33,7 +33,7 @@
         "@anthropic-ai/sdk": "1.25.0",
         "@google/genai": "3.12.0",
         "@reldens/server-utils": "^0.71.0",
-        "@reldens/utils": "^0.67.0",
+        "@reldens/utils": "^0.68.0",
         "image-js": "1.7.1",
         "fflate": "0.8.4",
         "multer": "2.5.0",
